@@ -1,3 +1,5 @@
+_`Page [Restored from archive.org] 2022. Maybe outdated`_
+
 ### [initrd-magisk boot stage](How-does-it-work%3F#initrd-magisk-boot-stage)
 * System launched with initrd-magisk (`initrd.img`) unpacked into root directory in first stage, then unpack original initrd_real.img to root directory.
 * Put `99_magisk` script into `/scripts`
@@ -13,5 +15,3 @@
 * `init `switch root directory to `/android` and execute `/init` to boot Android.
 ### [Android boot stage](How-does-it-work%3F#android-boot-stage)
 * Android boot with Magisk
-
-_`Page [Restored from archive.org] 2022. Maybe outdated`_
