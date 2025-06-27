@@ -1,10 +1,10 @@
 Welcome to the [restored] initrd-magisk wiki!
 
-### [How to use initrd-magisk?](https://github.com/HvTcCore/initrd-magisk/wiki/Home#how-to-use-initrd-magisk)
+### [How to use initrd-magisk?](https://github.com/HvTcCore/initrd-magisk/wiki/#how-to-use-initrd-magisk)
 [Read here](/https://github.com/HvTcCore/initrd-magisk/wiki/How-to-install-initrd-magisk)
-### [Which Magisk version support?](https://github.com/HvTcCore/initrd-magisk/wiki/Home#which-magisk-version-support)
+### [Which Magisk version support?](https://github.com/HvTcCore/initrd-magisk/wiki/#which-magisk-version-support)
 initrd-magisk only supports Magisk v27.0- / Kitsune v27.2-
-### [How to update Magisk?](https://github.com/HvTcCore/initrd-magisk/wiki/Home#how-to-update-magisk)
+### [How to update Magisk?](https://github.com/HvTcCore/initrd-magisk/wiki/#how-to-update-magisk)
 
 * `initrd-magisk` provides boot image support for Android x86 so you can just update any Magisk version from Magisk app.
 
