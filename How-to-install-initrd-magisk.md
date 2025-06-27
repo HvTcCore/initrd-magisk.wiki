@@ -1,3 +1,5 @@
+_`Page [Restored from archive.org] 2024. Maybe outdated`_
+
 ## [Download/Build](How-to-install-initrd-magisk#downloadbuild)
 There are two way:
 
@@ -57,5 +59,3 @@ There way to remove Magisk from system:
 ### [Important](How-to-install-initrd-magisk#important)
 * rusty-magisk is the broken Magisk implementation, using initrd-magisk along with rusty-magisk will cause unexpected bugs.
 * If you update Android-x86 OTA, it might wipe out `initrd.img` so you might need to do again.
-
-_`Page [Restored from archive.org] 2024. Maybe outdated`_
