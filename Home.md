@@ -3,7 +3,7 @@ _`Page [Restored from archive.org] 2023. Maybe outdated`_
 Welcome to the initrd-magisk wiki!
 
 ### [How to use initrd-magisk?](https://github.com/HvTcCore/initrd-magisk/wiki/#how-to-use-initrd-magisk)
-[Read here](/https://github.com/HvTcCore/initrd-magisk/wiki/How-to-install-initrd-magisk)
+[Read here](https://github.com/HvTcCore/initrd-magisk/wiki/How-to-install-initrd-magisk)
 ### [Which Magisk version support?](https://github.com/HvTcCore/initrd-magisk/wiki/#which-magisk-version-support)
 initrd-magisk only supports Magisk v27.0- / Kitsune v27.2-
 ### [How to update Magisk?](https://github.com/HvTcCore/initrd-magisk/wiki/#how-to-update-magisk)
